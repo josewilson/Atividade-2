@@ -30,7 +30,7 @@ Copiar código
 
 1. **Clonar o repositório**  
    ```bash
-   git clone [(https://github.com/josewilson/Atividade-2)](https://github.com/josewilson/Atividade-2.git
+   git clone https://github.com/josewilson/Atividade-2.git
 Acessar a pasta do projeto
 
 bash
